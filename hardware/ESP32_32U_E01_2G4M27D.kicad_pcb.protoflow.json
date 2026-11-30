@@ -144,7 +144,7 @@
         "drillMm": 0.5
       }
     ],
-    "activeLayerName": "B.Cu",
+    "activeLayerName": "F.Cu",
     "activeTraceWidthMm": 0.85,
     "activeViaPreset": {
       "label": "1 / 0.5",
@@ -427,6 +427,15 @@
       "diffPairGapMm": 0.25
     }
   ],
+  "routeMetadata": {
+    "zones": [
+      {
+        "id": "plane_B.Cu_gnd",
+        "ownership": "plane",
+        "locked": false
+      }
+    ]
+  },
   "deferredRawBlocks": [
     "(covering\n\t\t\t(front no)\n\t\t\t(back no)\n\t\t)",
     "(plugging\n\t\t\t(front no)\n\t\t\t(back no)\n\t\t)",

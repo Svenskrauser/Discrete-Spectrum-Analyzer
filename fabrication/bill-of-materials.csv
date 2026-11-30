@@ -1,0 +1,15 @@
+﻿Grupo;Referência;Quantidade;Descrição;Modelo ou especificação;Detalhe de montagem ou corrente
+Portadora;U1;1;DevKit ESP32-WROOM-32U;ESP32 clássico de 38 vias, duas fileiras 1×19, passo 2,54 mm, separação de 25,4 mm;DevKit autoalimentado com VBUS separado da linha de 5 V e detecção USB preservada. Ver USB_e_5V.md e qualificar cada variante antes de usar o PC
+Soquete de U1;U1;2;Soquete fêmea PTH 1×19;Passo 2,54 mm;Instalar os dois na mesma altura
+Portadora;U2 a U5;4;Transceptor Ebyte nRF24L01P + PA/LNA;E01-2G4M27D com SMA;Reservar até 0,50 A por módulo em transmissão a 3,3 V
+Soquetes de rádio;U2 a U5;4;Soquete fêmea PTH 2×4 de sinal;Passo 2,54 mm;Um por rádio
+Soquetes de rádio;U2 a U5;8;Soquete fêmea PTH 2×2 de apoio;Passo 2,54 mm;Dois por rádio, todos com a mesma altura do soquete de sinal
+Pinos de rádio quando faltam no módulo;U2 a U5;8;Par de pinos macho PTH 1×2 junto ao SMA;Passo 2,54 mm;Dois pares por rádio, para os quatro furos de apoio do módulo
+Portadora;U6;1;Módulo TP4056 V107 protegido com USB-C;SMD no verso da portadora, TP4056_USB_C_SMD_Sem_Pinos, seis ilhas sem pinos;Carga 1S Li-ion a 4,2 V, corrente programada conforme a célula. Qualificar a proteção para a corrente de descarga do conjunto
+Portadora;C1 a C4;4;Capacitor eletrolítico radial PTH 10 µF 16 V;Panasonic ECA1CM100, Ø5 × 11 mm, passo 2 mm;Pad 1 positivo no VCC de cada rádio
+Portadora;JP1 a JP9;9;Ponte axial PTH 0 Ω ¼ W;Yageo ZOR-25-T-52-0R, até 10 mΩ e 10 A a 70 °C conforme ficha;Dobrar as pernas para o passo individual marcado no layout, corpo na frente
+Portadora;SW1;1;Chave de correr SPDT lateral, mesma furação do Meshtastic;Peça fornecida pelo proprietário, contatos de potência para 4 A em corrente contínua;Verificar 4 A na tensão da célula no modelo real. O SK12D07VG3 de 0,3 A só é referência do contorno
+Portadora;J2;1;Conector JST XH vertical de 2 vias;B2B-XH-A(LF)(SN), passo 2,50 mm;3 A nominais com o contato e fio AWG 22 apropriados. Pad 1 positivo
+Chicote da bateria;J2;1;Conjunto de plugue de 2 vias com dois contatos crimpados;JST XHP-2 com contatos compatíveis para AWG 22;Confirmar polaridade por continuidade antes de conectar, dimensionar e medir corrente no conjunto completo
+Externo;J1 e TP1;1;Elevador de 5 V para o pino de alimentação do DevKit;Pololu U3V16F5;VIN em J1.1, GND em J1.2 e VOUT em TP1. Saída de 5 V para U1.19
+Externo;J2;1;Célula ou pack Li-ion 1S;4,2 V no fim da carga, corrente de carga admitida maior ou igual ao valor programado em U6;Na hipótese de quatro TX simultâneos, dimensionar a célula e a proteção para pelo menos 4 A contínuos e picos validados. O conjunto continua limitado pelo JST de 3 A
