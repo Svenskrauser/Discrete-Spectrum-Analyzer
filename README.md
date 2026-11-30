@@ -18,7 +18,7 @@ The **Discrete Spectrum Analyzer** is an electronics project built around an ESP
 
 <p align="center">
   <a href="assets/discrete-spectrum-analyzer-top.webp"><img src="assets/discrete-spectrum-analyzer-top.webp" width="48%" alt="Top view of the ESP32, four Ebyte RF modules, and carrier PCB."></a>
-  <a href="assets/discrete-spectrum-analyzer-bottom.webp"><img src="assets/discrete-spectrum-analyzer-bottom.webp" width="48%" alt="Bottom view of the board with copper on one side."></a>
+  <a href="assets/discrete-spectrum-analyzer-bottom.webp"><img src="assets/discrete-spectrum-analyzer-bottom.webp" width="48%" alt="Bottom copper routing (B.Cu), with the solder mask hidden to show traces, pads, and copper pours."></a>
 </p>
 
 <details>
