@@ -1,0 +1,185 @@
+(footprint "Ponte_0R_025W_10p24mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Resistor axial 0 ohm Yageo ZOR-25, corpo 6.3 x 2.3 mm. Montagem frontal. Solda no verso.")
+	(property "Reference" "JP**"
+		(at 0 -2.1 0)
+		(layer "F.SilkS")
+		(uuid "ea707fe0-b1fe-4dc8-ad60-443617d96fe5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "0R 1/4W"
+		(at 0 2.1 0)
+		(layer "F.Fab")
+		(uuid "7c558c38-5539-4b10-bfc9-1154a715098b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a8c4a25c-350a-4ce2-862d-2d5376f7bc73")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d3d96f42-b108-4243-b88a-60767304087e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers yes)
+	(fp_line
+		(start -3.15 -1.25)
+		(end -3.15 1.25)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "53e36161-33fe-432d-8dba-4cbf8217fe36")
+	)
+	(fp_line
+		(start -3.15 -1.25)
+		(end 3.15 -1.25)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "72515e61-703e-487b-964e-7c95e4645357")
+	)
+	(fp_line
+		(start -3.15 0)
+		(end -3.85 0)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "91b1227a-f22f-41be-8c89-49b3f1354a27")
+	)
+	(fp_line
+		(start -3.15 1.25)
+		(end 3.15 1.25)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d6e8f46f-b53d-483c-ab6b-04ac3a7846de")
+	)
+	(fp_line
+		(start 3.15 -1.25)
+		(end 3.15 1.25)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "dd83628a-6977-42f6-b181-719429d17c05")
+	)
+	(fp_line
+		(start 3.15 0)
+		(end 3.85 0)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "29f46409-7247-4cbe-a651-18231c2638f4")
+	)
+	(fp_rect
+		(start -6.27 -1.45)
+		(end 6.27 1.45)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "e05f045c-667e-45f0-ac73-96e180eae6a1")
+	)
+	(fp_line
+		(start -3.15 0)
+		(end -5.12 0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "cf11b94e-0867-494b-a813-197793051a2f")
+	)
+	(fp_line
+		(start 3.15 0)
+		(end 5.12 0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2e71b385-2508-4765-9669-3f92037be377")
+	)
+	(fp_rect
+		(start -3.15 -1.15)
+		(end 3.15 1.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "49a58985-da29-46f5-baa4-9c0247c5a5ff")
+	)
+	(pad "1" thru_hole circle
+		(at -5.12 0)
+		(size 1.8 1.8)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers yes)
+		(keep_end_layers no)
+		(uuid "f98b29c2-fbef-4472-9fad-7212a5684915")
+	)
+	(pad "1" thru_hole circle
+		(at 5.12 0)
+		(size 1.8 1.8)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers yes)
+		(keep_end_layers no)
+		(uuid "0e3c217c-7ad7-43cf-b42b-be2fe7c59eb9")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/Modelos3D/Ponte_0R_025W_10p24mm.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

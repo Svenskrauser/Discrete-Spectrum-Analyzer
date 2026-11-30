@@ -1,0 +1,8 @@
+Discrete Spectrum Analyzer, revision 1.3
+
+The electronics design is licensed under the GNU Affero General Public
+License version 3. See LICENSE.
+
+Renders show the assembled electronics with vendor and local component
+models. The KiCad project references those 3D models as external
+dependencies. The board STEP contains the bare PCB geometry.

@@ -1,0 +1,440 @@
+{
+  "schemaVersion": 1,
+  "setupState": {
+    "layerPreset": "twoLayer",
+    "layers": [
+      {
+        "name": "F.Cu",
+        "visible": true,
+        "routingEnabled": false
+      },
+      {
+        "name": "B.Cu",
+        "visible": true,
+        "routingEnabled": true
+      },
+      {
+        "name": "F.Adhes",
+        "visible": false,
+        "routingEnabled": false
+      },
+      {
+        "name": "B.Adhes",
+        "visible": false,
+        "routingEnabled": false
+      },
+      {
+        "name": "F.Paste",
+        "visible": false,
+        "routingEnabled": false
+      },
+      {
+        "name": "B.Paste",
+        "visible": false,
+        "routingEnabled": false
+      },
+      {
+        "name": "F.SilkS",
+        "visible": true,
+        "routingEnabled": false
+      },
+      {
+        "name": "B.SilkS",
+        "visible": true,
+        "routingEnabled": false
+      },
+      {
+        "name": "F.Mask",
+        "visible": false,
+        "routingEnabled": false
+      },
+      {
+        "name": "B.Mask",
+        "visible": false,
+        "routingEnabled": false
+      },
+      {
+        "name": "Dwgs.User",
+        "visible": true,
+        "routingEnabled": false
+      },
+      {
+        "name": "Cmts.User",
+        "visible": true,
+        "routingEnabled": false
+      },
+      {
+        "name": "Eco1.User",
+        "visible": true,
+        "routingEnabled": false
+      },
+      {
+        "name": "Eco2.User",
+        "visible": true,
+        "routingEnabled": false
+      },
+      {
+        "name": "Edge.Cuts",
+        "visible": true,
+        "routingEnabled": false
+      },
+      {
+        "name": "Margin",
+        "visible": false,
+        "routingEnabled": false
+      },
+      {
+        "name": "F.CrtYd",
+        "visible": true,
+        "routingEnabled": false
+      },
+      {
+        "name": "B.CrtYd",
+        "visible": true,
+        "routingEnabled": false
+      },
+      {
+        "name": "F.Fab",
+        "visible": true,
+        "routingEnabled": false
+      },
+      {
+        "name": "B.Fab",
+        "visible": true,
+        "routingEnabled": false
+      }
+    ],
+    "traceWidthPresets": [
+      {
+        "label": "0.4 mm",
+        "widthMm": 0.4
+      },
+      {
+        "label": "0.5 mm",
+        "widthMm": 0.5
+      },
+      {
+        "label": "0.8 mm",
+        "widthMm": 0.8
+      },
+      {
+        "label": "1 mm",
+        "widthMm": 1.0
+      }
+    ],
+    "viaPresets": [
+      {
+        "label": "0.45 / 0.2",
+        "diameterMm": 0.45,
+        "drillMm": 0.2
+      },
+      {
+        "label": "0.6 / 0.3",
+        "diameterMm": 0.6,
+        "drillMm": 0.3
+      },
+      {
+        "label": "0.8 / 0.4",
+        "diameterMm": 0.8,
+        "drillMm": 0.4
+      },
+      {
+        "label": "1 / 0.5",
+        "diameterMm": 1.0,
+        "drillMm": 0.5
+      }
+    ],
+    "activeLayerName": "B.Cu",
+    "activeTraceWidthMm": 0.85,
+    "activeViaPreset": {
+      "label": "1 / 0.5",
+      "diameterMm": 1.0,
+      "drillMm": 0.5
+    },
+    "defaultTextFontFace": "KiCad Font",
+    "snapToGrid": true,
+    "showGrid": true,
+    "gridSizeMm": 0.25,
+    "clearanceMm": 0.4,
+    "boardEdgeClearanceMm": 0.5
+  },
+  "stackup": {
+    "boardThicknessMm": 1.6,
+    "layers": [
+      {
+        "name": "F.Cu",
+        "type": "signal",
+        "thicknessMm": 0.0,
+        "role": "signal",
+        "routingEnabled": false
+      },
+      {
+        "name": "B.Cu",
+        "type": "signal",
+        "thicknessMm": 0.035,
+        "role": "groundPlane",
+        "routingEnabled": true
+      },
+      {
+        "name": "B.Adhes",
+        "type": "user",
+        "thicknessMm": 0.1,
+        "role": "mechanical",
+        "routingEnabled": false
+      },
+      {
+        "name": "F.Adhes",
+        "type": "user",
+        "thicknessMm": 0.1,
+        "role": "mechanical",
+        "routingEnabled": false
+      },
+      {
+        "name": "B.Paste",
+        "type": "user",
+        "thicknessMm": 0.1,
+        "role": "mechanical",
+        "routingEnabled": false
+      },
+      {
+        "name": "F.Paste",
+        "type": "user",
+        "thicknessMm": 0.1,
+        "role": "mechanical",
+        "routingEnabled": false
+      },
+      {
+        "name": "B.SilkS",
+        "type": "user",
+        "thicknessMm": 0.1,
+        "role": "mechanical",
+        "routingEnabled": false
+      },
+      {
+        "name": "F.SilkS",
+        "type": "user",
+        "thicknessMm": 0.1,
+        "role": "mechanical",
+        "routingEnabled": false
+      },
+      {
+        "name": "B.Mask",
+        "type": "user",
+        "thicknessMm": 0.1,
+        "role": "mechanical",
+        "routingEnabled": false
+      },
+      {
+        "name": "F.Mask",
+        "type": "user",
+        "thicknessMm": 0.1,
+        "role": "mechanical",
+        "routingEnabled": false
+      },
+      {
+        "name": "Dwgs.User",
+        "type": "user",
+        "thicknessMm": 0.1,
+        "role": "mechanical",
+        "routingEnabled": false
+      },
+      {
+        "name": "Cmts.User",
+        "type": "user",
+        "thicknessMm": 0.1,
+        "role": "mechanical",
+        "routingEnabled": false
+      },
+      {
+        "name": "Eco1.User",
+        "type": "user",
+        "thicknessMm": 0.1,
+        "role": "mechanical",
+        "routingEnabled": false
+      },
+      {
+        "name": "Eco2.User",
+        "type": "user",
+        "thicknessMm": 0.1,
+        "role": "mechanical",
+        "routingEnabled": false
+      },
+      {
+        "name": "Edge.Cuts",
+        "type": "user",
+        "thicknessMm": 0.1,
+        "role": "mechanical",
+        "routingEnabled": false
+      },
+      {
+        "name": "Margin",
+        "type": "user",
+        "thicknessMm": 0.1,
+        "role": "mechanical",
+        "routingEnabled": false
+      },
+      {
+        "name": "B.CrtYd",
+        "type": "user",
+        "thicknessMm": 0.1,
+        "role": "mechanical",
+        "routingEnabled": false
+      },
+      {
+        "name": "F.CrtYd",
+        "type": "user",
+        "thicknessMm": 0.1,
+        "role": "mechanical",
+        "routingEnabled": false
+      },
+      {
+        "name": "B.Fab",
+        "type": "user",
+        "thicknessMm": 0.1,
+        "role": "mechanical",
+        "routingEnabled": false
+      },
+      {
+        "name": "F.Fab",
+        "type": "user",
+        "thicknessMm": 0.1,
+        "role": "mechanical",
+        "routingEnabled": false
+      }
+    ]
+  },
+  "boardConstraints": {
+    "minTraceWidthMm": 0.4,
+    "minClearanceMm": 0.4,
+    "minViaDiameterMm": 0.5,
+    "minViaDrillMm": 0.3,
+    "minAnnularMm": 0.1,
+    "minHoleMm": 0.3,
+    "holeToHoleMm": 0.25,
+    "holeClearanceMm": 0.25,
+    "routingGroups": [],
+    "differentialPairs": []
+  },
+  "autorouteSettings": {
+    "preset": "balancedTwoLayer",
+    "allowedLayers": [
+      "B.Cu"
+    ],
+    "planeNetNames": [
+      "gnd"
+    ],
+    "routeUnroutedOnly": false,
+    "preserveManualCopper": true,
+    "allowVias": false,
+    "aggressiveRipup": false,
+    "stitchGroundReturns": false,
+    "repairPlanes": false,
+    "gridStepMm": 0.5,
+    "maxPasses": 3
+  },
+  "netClasses": [
+    {
+      "name": "Default",
+      "description": "",
+      "clearanceMm": 0.4,
+      "traceWidthMm": 0.42,
+      "viaDiameterMm": 0.6,
+      "viaDrillMm": 0.3,
+      "netNames": [
+        "CELL_N",
+        "CELL_P",
+        "OUT_P",
+        "ce1",
+        "ce2",
+        "ce3",
+        "ce4",
+        "csn1",
+        "csn2",
+        "csn3",
+        "csn4",
+        "gnd",
+        "hmiso",
+        "hmosi",
+        "hsck",
+        "hsck_B",
+        "unconnected-(SW1-OFF-Pad1)",
+        "unconnected-(U1-3V3-Pad1)",
+        "unconnected-(U1-CLK_GPIO6-Pad38)",
+        "unconnected-(U1-CMD_GPIO11-Pad18)",
+        "unconnected-(U1-EN-Pad2)",
+        "unconnected-(U1-GND-Pad14)",
+        "unconnected-(U1-GND-Pad20)",
+        "unconnected-(U1-GPIO0-Pad33)",
+        "unconnected-(U1-GPIO12-Pad13)",
+        "unconnected-(U1-GPIO15-Pad35)",
+        "unconnected-(U1-GPIO2-Pad34)",
+        "unconnected-(U1-GPIO34-Pad5)",
+        "unconnected-(U1-GPIO4-Pad32)",
+        "unconnected-(U1-GPIO5-Pad29)",
+        "unconnected-(U1-RX0_GPIO3-Pad24)",
+        "unconnected-(U1-SD0_GPIO7-Pad37)",
+        "unconnected-(U1-SD1_GPIO8-Pad36)",
+        "unconnected-(U1-SD2_GPIO9-Pad16)",
+        "unconnected-(U1-SD3_GPIO10-Pad17)",
+        "unconnected-(U1-TX0_GPIO1-Pad23)",
+        "unconnected-(U1-VN_GPIO39-Pad4)",
+        "unconnected-(U1-VP_GPIO36-Pad3)",
+        "unconnected-(U2-GND-Pad10)",
+        "unconnected-(U2-GND-Pad11)",
+        "unconnected-(U2-GND-Pad12)",
+        "unconnected-(U2-GND-Pad9)",
+        "unconnected-(U2-IRQ-Pad8)",
+        "unconnected-(U2-LIVRE_1-Pad13)",
+        "unconnected-(U2-LIVRE_2-Pad14)",
+        "unconnected-(U2-LIVRE_3-Pad15)",
+        "unconnected-(U2-LIVRE_4-Pad16)",
+        "unconnected-(U3-GND-Pad10)",
+        "unconnected-(U3-GND-Pad11)",
+        "unconnected-(U3-GND-Pad12)",
+        "unconnected-(U3-GND-Pad9)",
+        "unconnected-(U3-IRQ-Pad8)",
+        "unconnected-(U3-LIVRE_1-Pad13)",
+        "unconnected-(U3-LIVRE_2-Pad14)",
+        "unconnected-(U3-LIVRE_3-Pad15)",
+        "unconnected-(U3-LIVRE_4-Pad16)",
+        "unconnected-(U4-GND-Pad10)",
+        "unconnected-(U4-GND-Pad11)",
+        "unconnected-(U4-GND-Pad12)",
+        "unconnected-(U4-GND-Pad9)",
+        "unconnected-(U4-IRQ-Pad8)",
+        "unconnected-(U4-LIVRE_1-Pad13)",
+        "unconnected-(U4-LIVRE_2-Pad14)",
+        "unconnected-(U4-LIVRE_3-Pad15)",
+        "unconnected-(U4-LIVRE_4-Pad16)",
+        "unconnected-(U5-GND-Pad10)",
+        "unconnected-(U5-GND-Pad11)",
+        "unconnected-(U5-GND-Pad12)",
+        "unconnected-(U5-GND-Pad9)",
+        "unconnected-(U5-IRQ-Pad8)",
+        "unconnected-(U5-LIVRE_1-Pad13)",
+        "unconnected-(U5-LIVRE_2-Pad14)",
+        "unconnected-(U5-LIVRE_3-Pad15)",
+        "unconnected-(U5-LIVRE_4-Pad16)",
+        "unconnected-(U6-IN+-Pad5)",
+        "unconnected-(U6-IN--Pad6)",
+        "v5",
+        "vbat",
+        "vmiso",
+        "vmosi",
+        "vsck"
+      ],
+      "diffPairWidthMm": 0.2,
+      "diffPairGapMm": 0.25
+    }
+  ],
+  "deferredRawBlocks": [
+    "(covering\n\t\t\t(front no)\n\t\t\t(back no)\n\t\t)",
+    "(plugging\n\t\t\t(front no)\n\t\t\t(back no)\n\t\t)",
+    "(capping no)",
+    "(filling no)"
+  ],
+  "pageSetup": {
+    "paperSize": "Infinite",
+    "paperPortrait": false
+  }
+}

@@ -1,0 +1,260 @@
+(footprint "TP4056_USB_C_V107_PTH_Frente"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Módulo carregador protegido V107 com USB-C, montado na frente em seis pinos passantes curtos. Seis furos de 1,05 mm. Montar com 2,54 mm de afastamento da placa.")
+	(tags "TP4056 V107 DW01 8205A USB-C 18650 charger module")
+	(property "Reference" "REF**"
+		(at 0 -8.5 0)
+		(layer "F.SilkS")
+		(uuid "ddd705dc-ebe6-45ab-aee8-7f513d92a8f4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "TP4056_USB_C_V107_PTH_Frente"
+		(at 0 10.2 0)
+		(layer "F.Fab")
+		(uuid "7a26f4c0-bf05-4b5e-9120-9b451fa10f60")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1b60da08-c9c3-48a0-8363-f3ccfaed0a43")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "43ef9d9d-350e-48be-8e51-3c46ea23970f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start 12.45 -4.2)
+		(end 13.2 -4.2)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "62e0c581-e541-4262-91a0-5e9c93e74f02")
+	)
+	(fp_line
+		(start 12.82 -4.58)
+		(end 12.82 -3.82)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "08e401bf-b3c0-4d15-ba5f-bd1eff3cbd03")
+	)
+	(fp_rect
+		(start -15.4 -8.95)
+		(end 14.4 8.95)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "86a3df66-8805-46cb-8a0c-a183a1da1f78")
+	)
+	(fp_line
+		(start -15.15 -4.5)
+		(end -15.15 4.5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "653b5ed6-30d7-48a7-a9bd-3a1eca10881d")
+	)
+	(fp_rect
+		(start -14.15 -8.7)
+		(end 14.15 8.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "682afc0a-4afd-4588-8494-375ebc9eef0f")
+	)
+	(fp_text user "IN+"
+		(at -9.7 -7.2 0)
+		(layer "F.Fab")
+		(uuid "4722661e-d652-4ae5-8f09-f7c0c41d2ad5")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(fp_text user "IN-"
+		(at -9.7 7.2 0)
+		(layer "F.Fab")
+		(uuid "389e6786-68b6-4a2d-a4ff-a31aeb51b8a8")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(fp_text user "USB-C"
+		(at -9.5 0 0)
+		(layer "F.Fab")
+		(uuid "8ffb580d-9dd5-40cc-99b3-2fb2c8e93871")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "OUT+"
+		(at 7.6 -7.2 0)
+		(layer "F.Fab")
+		(uuid "019ea533-9349-48e3-a937-12bc903e9e3e")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(fp_text user "OUT-"
+		(at 7.6 7.2 0)
+		(layer "F.Fab")
+		(uuid "fb605b73-9635-45ad-b1ce-912969c50e6f")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(fp_text user "B+"
+		(at 8.1 -4.2 0)
+		(layer "F.Fab")
+		(uuid "5672fe29-3816-4ee7-9783-c90421ce37bb")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(fp_text user "B-"
+		(at 8.1 4.2 0)
+		(layer "F.Fab")
+		(uuid "c0075949-f6f8-4fd1-87eb-8b785157bef7")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 10.85 -3.7)
+		(size 2.4 2.4)
+		(drill 1.05)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers yes)
+		(keep_end_layers no)
+		(uuid "e6a0de7a-72fa-4413-9617-cc671a20f468")
+	)
+	(pad "2" thru_hole circle
+		(at 10.85 3.6)
+		(size 2.4 2.4)
+		(drill 1.05)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers yes)
+		(keep_end_layers no)
+		(uuid "92e16e45-6a6d-4c21-87a7-b8c21b98429e")
+	)
+	(pad "3" thru_hole circle
+		(at 10.85 -6.9)
+		(size 2.4 2.4)
+		(drill 1.05)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers yes)
+		(keep_end_layers no)
+		(uuid "e14c7810-adb8-4987-96c3-033e67f59710")
+	)
+	(pad "4" thru_hole circle
+		(at 10.85 7.1)
+		(size 2.4 2.4)
+		(drill 1.05)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers yes)
+		(keep_end_layers no)
+		(uuid "0288b6bd-6c6e-4844-b788-0c26cdab72e7")
+	)
+	(pad "5" thru_hole circle
+		(at -12.05 -7)
+		(size 2.4 2.4)
+		(drill 1.05)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers yes)
+		(keep_end_layers no)
+		(uuid "703e2622-bceb-47c6-9519-e9eadb58faa3")
+	)
+	(pad "6" thru_hole circle
+		(at -12.05 7)
+		(size 2.4 2.4)
+		(drill 1.05)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers yes)
+		(keep_end_layers no)
+		(uuid "cc5979b5-8ef0-436f-8b8e-4fb00bd2132c")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/Modelos3D/TP4056_Charging_Module_Type_C_cores.wrl"
+		(offset
+			(xyz 0 0 2.64)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 180)
+		)
+	)
+	(model "${KIPRJMOD}/Modelos3D/TP4056_V107_6_Pinos.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

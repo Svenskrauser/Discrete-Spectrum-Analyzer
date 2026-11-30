@@ -1,0 +1,85 @@
+(footprint "Chicote_Boost_2_fios_P3p00"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Dois pontos de solda VBAT e GND para a entrada do conversor externo. Passo 3,00 mm.")
+	(property "Reference" "REF**"
+		(at 0 -2.2 0)
+		(layer "F.SilkS")
+		(uuid "eb8288bb-533c-4e4a-9947-981882db80b7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Chicote_Boost_2_fios_P3p00"
+		(at 0 2.3 0)
+		(layer "F.Fab")
+		(uuid "52928984-125a-405d-ba0c-2f8d04c95a87")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3bdee727-56fe-4281-a445-6d331a620506")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2a6457a8-0eb6-4e7a-94ff-992c6415f261")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -4.25 -1.25)
+		(end 1.25 1.25)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "49191997-9fd3-4502-a445-099bc1c9cb10")
+	)
+	(pad "1" thru_hole rect
+		(at -3 0)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers yes)
+		(keep_end_layers no)
+		(uuid "1c96c7c0-157f-4ffe-81fb-c848a01ef8fe")
+	)
+	(pad "2" thru_hole circle
+		(at 0 0)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers yes)
+		(keep_end_layers no)
+		(uuid "cfc78d8a-0481-491f-b2f6-962a8ff98f7a")
+	)
+	(embedded_fonts no)
+	(fp_text user "VBAT" (at -6.9 0 0) (layer "F.SilkS") (uuid "6bdd8d17-52f2-5434-aaeb-61d5ddfafeef") (effects (font (size 1.0 1.0) (thickness 0.15))))
+	(fp_text user "GND" (at 3.3 0 0) (layer "F.SilkS") (uuid "28611c08-a776-54c3-9085-370172f9bbc0") (effects (font (size 1.0 1.0) (thickness 0.15))))
+)

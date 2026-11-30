@@ -1,0 +1,145 @@
+(footprint "Ponte_0R_025W_7p36mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Resistor axial 0 ohm Yageo ZOR-25, corpo 6.3 x 2.3 mm. Montagem frontal. Solda no verso.")
+	(property "Reference" "JP**"
+		(at 0 -2.1 0)
+		(layer "F.SilkS")
+		(uuid "0947a908-352e-4b04-98a2-cfd46aa159f7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "0R 1/4W"
+		(at 0 2.1 0)
+		(layer "F.Fab")
+		(uuid "3f994468-8b4c-4ab6-94de-e27c7d82ff1e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b9a6dbcd-a36c-4388-a0d0-5370f3c91a52")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f3f71a65-3c2d-4c97-ac6b-7359aa7cefdd")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers yes)
+	(fp_line
+		(start -3.15 -1.25)
+		(end 3.15 -1.25)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a3487d95-6af9-4b6a-b1ee-7bdffd62138d")
+	)
+	(fp_line
+		(start -3.15 1.25)
+		(end 3.15 1.25)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9a0c8ba5-6d91-45b6-bff6-a8f719d67e8b")
+	)
+	(fp_rect
+		(start -4.83 -1.45)
+		(end 4.83 1.45)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "637e2491-d475-4792-a00c-db823194b703")
+	)
+	(fp_line
+		(start -3.15 0)
+		(end -3.68 0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9c403cca-b6fd-4993-aeb2-46f6c61e1bb4")
+	)
+	(fp_line
+		(start 3.15 0)
+		(end 3.68 0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7a351e75-f3c4-46b9-b091-d33a8f56571e")
+	)
+	(fp_rect
+		(start -3.15 -1.15)
+		(end 3.15 1.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "ee0a32f8-680e-42e3-814c-66b42f79fcf9")
+	)
+	(pad "1" thru_hole circle
+		(at -3.68 0)
+		(size 1.8 1.8)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers yes)
+		(keep_end_layers no)
+		(uuid "950037d8-bb1e-4cdb-9a49-77c44b6f2afd")
+	)
+	(pad "1" thru_hole circle
+		(at 3.68 0)
+		(size 1.8 1.8)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers yes)
+		(keep_end_layers no)
+		(uuid "17723493-359a-4aa4-955c-9c6342749af6")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/Modelos3D/Ponte_0R_025W_7p36mm.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
