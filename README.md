@@ -49,7 +49,6 @@ The **Discrete Spectrum Analyzer** is an electronics project built around an ESP
 
 ## Open the project
 
-- Open [the Protoflow project](hardware/ESP32_32U_E01_2G4M27D.protoflow).
 - In KiCad, open [the project file](hardware/ESP32_32U_E01_2G4M27D.kicad_pro), [the schematic](hardware/ESP32_32U_E01_2G4M27D.kicad_sch), or [the PCB](hardware/ESP32_32U_E01_2G4M27D.kicad_pcb). The component models are included and load from paths relative to the KiCad project.
 
 ## Fabrication
@@ -58,7 +57,7 @@ The **Discrete Spectrum Analyzer** is an electronics project built around an ESP
 - [Charger assembly notes](fabrication/assembly.md)
 - [Bill of materials in Portuguese](fabrication/bill-of-materials.csv)
 
-KiCad reports zero ERC findings, zero DRC errors and zero unconnected items. The remaining warnings cover ten footprint library mismatches, one silkscreen overlap, and thirteen PCB-to-schematic field mismatches. The Rev. 1.4 Gerber and drill geometry matches the package supplied with this revision.
+KiCad reports zero ERC findings, zero DRC errors and zero unconnected items. The remaining warnings cover ten footprint library mismatches and one silkscreen overlap. The Rev. 1.4 Gerber and drill geometry matches the package supplied with this revision.
 
 ## Mechanical models
 

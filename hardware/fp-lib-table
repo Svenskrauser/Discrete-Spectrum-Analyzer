@@ -1,9 +1,9 @@
 (fp_lib_table
   (lib
-    (name "ProtoFlow.pretty")
+    (name "ProjectFootprints")
     (type "KiCad")
-    (uri "${KIPRJMOD}/ProtoFlow.pretty")
+    (uri "${KIPRJMOD}/ProjectFootprints.pretty")
     (options "")
-    (descr "ProtoFlow Project Footprints (Portable)")
+    (descr "Project footprints")
   )
 )

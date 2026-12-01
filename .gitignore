@@ -2,6 +2,5 @@
 *-backups/
 ~*.lck
 fp-info-cache
-.fasteda/
 .DS_Store
 Thumbs.db

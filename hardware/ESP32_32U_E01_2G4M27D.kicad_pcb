@@ -1,4 +1,4 @@
-(kicad_pcb (version 20211014) (generator "protoflow_pcb_editor_v4")
+(kicad_pcb (version 20211014)
   (general
     (thickness 1.6)
   )
@@ -152,7 +152,7 @@
   (net 79 "vmiso")
   (net 80 "vmosi")
   (net 81 "vsck")
-  (footprint "ProtoFlow.pretty:MountingHole_3.2mm_M3"
+  (footprint "ProjectFootprints:MountingHole_3.2mm_M3"
     (layer "F.Cu")
     (at 31.6 89.1 0)
     locked
@@ -201,7 +201,7 @@
 			)
 		)
   )
-  (footprint "ProtoFlow.pretty:CAP-TH_BD5.0-P2.00-D0.6-FD"
+  (footprint "ProjectFootprints:CAP-TH_BD5.0-P2.00-D0.6-FD"
     (layer "F.Cu")
     (at 70.4 48 180)
     (attr through_hole)
@@ -358,20 +358,8 @@
 				)
 			)
 		)
-    (property "Protoflow_Source" "kicad"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "2b7f4fe3-1644-5697-89a4-19edf9125526")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
   )
-  (footprint "ProtoFlow.pretty:Ponte_0R_025W_7p62mm"
+  (footprint "ProjectFootprints:Ponte_0R_025W_7p62mm"
     (layer "F.Cu")
     (at 49.9 22 270)
     (attr through_hole)
@@ -423,7 +411,7 @@
 		)
     (duplicate_pad_numbers_are_jumpers yes)
   )
-  (footprint "ProtoFlow.pretty:DevKit_ESP32_WROOM_32U_38P"
+  (footprint "ProjectFootprints:DevKit_ESP32_WROOM_32U_38P"
     (layer "F.Cu")
     (at 51.85 71 270)
     (attr through_hole)
@@ -843,20 +831,8 @@
 				)
 			)
 		)
-    (property "Protoflow_Source" "kicad"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "8ffc026f-8954-5bd7-8286-fe0ca927787b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
   )
-  (footprint "ProtoFlow.pretty:Ponte_0R_025W_19p5mm"
+  (footprint "ProjectFootprints:Ponte_0R_025W_19p5mm"
     (layer "F.Cu")
     (at 89.23 43.1 0)
     (attr through_hole)
@@ -934,7 +910,7 @@
 		)
     (duplicate_pad_numbers_are_jumpers yes)
   )
-  (footprint "ProtoFlow.pretty:Ilha_VOUT_5V_PTH"
+  (footprint "ProjectFootprints:Ilha_VOUT_5V_PTH"
     (layer "F.Cu")
     (at 28.99 54.3 0)
     (attr through_hole exclude_from_pos_files exclude_from_bom)
@@ -983,7 +959,7 @@
 		)
     (path "/b009e49a-0007-47ea-953c-a9b4760ce513")
   )
-  (footprint "ProtoFlow.pretty:Ebyte_E01_2G4M27D_Soquetes"
+  (footprint "ProjectFootprints:Ebyte_E01_2G4M27D_Soquetes"
     (layer "F.Cu")
     (at 39.25 24.25 180)
     locked
@@ -1196,20 +1172,8 @@
 				)
 			)
 		)
-    (property "Protoflow_Source" "kicad"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "3ff09a4f-8c33-52a9-85a6-eac89ff1663f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
   )
-  (footprint "ProtoFlow.pretty:SW-TH_SK12D07VG3"
+  (footprint "ProjectFootprints:SW-TH_SK12D07VG3"
     (layer "F.Cu")
     (at 105.35 56.25 90)
     (attr through_hole)
@@ -1313,7 +1277,7 @@
 			)
 		)
   )
-  (footprint "ProtoFlow.pretty:Chicote_Boost_2_fios_P3p00"
+  (footprint "ProjectFootprints:Chicote_Boost_2_fios_P3p00"
     (layer "F.Cu")
     (at 86.25 59 180)
     (attr through_hole exclude_from_pos_files exclude_from_bom)
@@ -1367,7 +1331,7 @@
 			)
 		)
   )
-  (footprint "ProtoFlow.pretty:TP4056_USB_C_SMD_Sem_Pinos"
+  (footprint "ProjectFootprints:TP4056_USB_C_SMD_Sem_Pinos"
     (layer "B.Cu")
     (at 94.25 74 180)
     (attr smd)
@@ -1458,20 +1422,8 @@
 				)
 			)
 		)
-    (property "Protoflow_Source" "kicad"
-			(at 0 0 0)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "1739e4b5-ee70-5aa3-a891-ac4a4f100f42")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
   )
-  (footprint "ProtoFlow.pretty:Ebyte_E01_2G4M27D_Soquetes"
+  (footprint "ProjectFootprints:Ebyte_E01_2G4M27D_Soquetes"
     (layer "F.Cu")
     (at 97.75 24.25 180)
     locked
@@ -1684,20 +1636,8 @@
 				)
 			)
 		)
-    (property "Protoflow_Source" "kicad"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b36b3575-eb11-506c-87bf-cb695f68534a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
   )
-  (footprint "ProtoFlow.pretty:MountingHole_3.2mm_M3"
+  (footprint "ProjectFootprints:MountingHole_3.2mm_M3"
     (layer "F.Cu")
     (at 103.85 89.1 0)
     locked
@@ -1746,7 +1686,7 @@
 			)
 		)
   )
-  (footprint "ProtoFlow.pretty:Ebyte_E01_2G4M27D_Soquetes"
+  (footprint "ProjectFootprints:Ebyte_E01_2G4M27D_Soquetes"
     (layer "F.Cu")
     (at 58.75 24.25 180)
     locked
@@ -1959,20 +1899,8 @@
 				)
 			)
 		)
-    (property "Protoflow_Source" "kicad"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "5e1c32b8-96a2-5134-bd87-a2d4692ee4d3")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
   )
-  (footprint "ProtoFlow.pretty:MountingHole_3.2mm_M3"
+  (footprint "ProjectFootprints:MountingHole_3.2mm_M3"
     (layer "F.Cu")
     (at 103.85 19.1 0)
     locked
@@ -2021,7 +1949,7 @@
 			)
 		)
   )
-  (footprint "ProtoFlow.pretty:Ponte_0R_025W_19p5mm"
+  (footprint "ProjectFootprints:Ponte_0R_025W_19p5mm"
     (layer "F.Cu")
     (at 89.23 32.4 0)
     (attr through_hole)
@@ -2099,7 +2027,7 @@
 		)
     (duplicate_pad_numbers_are_jumpers yes)
   )
-  (footprint "ProtoFlow.pretty:Ponte_0R_025W_10p24mm"
+  (footprint "ProjectFootprints:Ponte_0R_025W_10p24mm"
     (layer "F.Cu")
     (at 92.92 15.88 0)
     (attr through_hole)
@@ -2155,7 +2083,7 @@
 		)
     (duplicate_pad_numbers_are_jumpers yes)
   )
-  (footprint "ProtoFlow.pretty:Ponte_0R_025W_19p5mm"
+  (footprint "ProjectFootprints:Ponte_0R_025W_19p5mm"
     (layer "F.Cu")
     (at 91.77 52.7 0)
     (attr through_hole)
@@ -2233,7 +2161,7 @@
 		)
     (duplicate_pad_numbers_are_jumpers yes)
   )
-  (footprint "ProtoFlow.pretty:MountingHole_3.2mm_M3"
+  (footprint "ProjectFootprints:MountingHole_3.2mm_M3"
     (layer "F.Cu")
     (at 33.75 18.75 0)
     locked
@@ -2282,7 +2210,7 @@
 			)
 		)
   )
-  (footprint "ProtoFlow.pretty:Ponte_0R_025W_19p5mm"
+  (footprint "ProjectFootprints:Ponte_0R_025W_19p5mm"
     (layer "F.Cu")
     (at 52.77 52.7 0)
     (attr through_hole)
@@ -2360,7 +2288,7 @@
 		)
     (duplicate_pad_numbers_are_jumpers yes)
   )
-  (footprint "ProtoFlow.pretty:Ebyte_E01_2G4M27D_Soquetes"
+  (footprint "ProjectFootprints:Ebyte_E01_2G4M27D_Soquetes"
     (layer "F.Cu")
     (at 78.25 24.25 180)
     locked
@@ -2573,20 +2501,8 @@
 				)
 			)
 		)
-    (property "Protoflow_Source" "kicad"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d3bd34d9-7dfa-5eba-951d-38f300791bf5")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
   )
-  (footprint "ProtoFlow.pretty:Ponte_0R_025W_7p62mm"
+  (footprint "ProjectFootprints:Ponte_0R_025W_7p62mm"
     (layer "F.Cu")
     (at 69.4 22 270)
     (attr through_hole)
@@ -2638,7 +2554,7 @@
 		)
     (duplicate_pad_numbers_are_jumpers yes)
   )
-  (footprint "ProtoFlow.pretty:Ponte_0R_025W_7p36mm"
+  (footprint "ProjectFootprints:Ponte_0R_025W_7p36mm"
     (layer "F.Cu")
     (at 100.52 47.25 0)
     (attr through_hole)
@@ -2712,7 +2628,7 @@
 		)
     (duplicate_pad_numbers_are_jumpers yes)
   )
-  (footprint "ProtoFlow.pretty:CAP-TH_BD5.0-P2.00-D0.6-FD"
+  (footprint "ProjectFootprints:CAP-TH_BD5.0-P2.00-D0.6-FD"
     (layer "F.Cu")
     (at 50.9 48 180)
     (attr through_hole)
@@ -2869,20 +2785,8 @@
 				)
 			)
 		)
-    (property "Protoflow_Source" "kicad"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "5a988499-ebf2-5701-9513-33c262e19225")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
   )
-  (footprint "ProtoFlow.pretty:Ponte_0R_025W_19p5mm"
+  (footprint "ProjectFootprints:Ponte_0R_025W_19p5mm"
     (layer "F.Cu")
     (at 50.23 32.4 0)
     (attr through_hole)
@@ -2960,7 +2864,7 @@
 		)
     (duplicate_pad_numbers_are_jumpers yes)
   )
-  (footprint "ProtoFlow.pretty:CAP-TH_BD5.0-P2.00-D0.6-FD"
+  (footprint "ProjectFootprints:CAP-TH_BD5.0-P2.00-D0.6-FD"
     (layer "F.Cu")
     (at 31.4 48 180)
     (attr through_hole)
@@ -3117,20 +3021,8 @@
 				)
 			)
 		)
-    (property "Protoflow_Source" "kicad"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "41e96f8f-41ae-58ad-b0bf-ad7a88bef631")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
   )
-  (footprint "ProtoFlow.pretty:CAP-TH_BD5.0-P2.00-D0.6-FD"
+  (footprint "ProjectFootprints:CAP-TH_BD5.0-P2.00-D0.6-FD"
     (layer "F.Cu")
     (at 89.9 48 180)
     (attr through_hole)
@@ -3287,20 +3179,8 @@
 				)
 			)
 		)
-    (property "Protoflow_Source" "kicad"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "5e0859d3-dfcb-5294-9323-9fa10ef163c9")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
   )
-  (footprint "ProtoFlow.pretty:CONN-TH_B2B-XH-A-LF-SN"
+  (footprint "ProjectFootprints:CONN-TH_B2B-XH-A-LF-SN"
     (layer "F.Cu")
     (at 94.65 85 0)
     (attr through_hole)

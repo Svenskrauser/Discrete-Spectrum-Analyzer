@@ -1,6 +1,5 @@
 (footprint "TP4056_USB_C_SMD_Sem_Pinos"
   (version 20221018)
-  (generator "protoflow_footprint_v2")
   (layer "F.Cu")
   (descr "V107 protected TP4056 Type-C module, face-to-face on six bottom annuli. Six SMT lands without electrical drills. Solder height nominal 0.10 mm. Four NPTH reliefs for USB shell solder joints. Verify the assembled module underside and the reflow profile.")
   (tags "TP4056 V107 DW01 8205A USB-C 18650 charger module")
