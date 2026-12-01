@@ -1,8 +1,12 @@
-Discrete Spectrum Analyzer, revision 1.4
+Discrete Spectrum Analyzer, revision 1.4.1 (mechanical update)
 
 The electronics design is licensed under the GNU Affero General Public
-License version 3. See LICENSE.
+License version 3. See LICENSE. The PCB revision is 1.4.
 
-Renders show the assembled electronics with vendor and local component
-models. The KiCad project references those 3D models as external
-dependencies. The board STEP contains the bare PCB geometry.
+The mechanical assembly incorporates component models from the KiCad
+libraries, distributed under CC BY-SA 4.0 with the KiCad library exception.
+See hardware/KICAD-MODELS-LICENSE.md. Contributors are credited
+through the originating KiCad library. The Ebyte assembly also incorporates
+a reconstructed SMA reference based on COAX Connectors model 30-462-D3-1.1.
+Component CAD and vendor material retain the applicable upstream terms.
+See mechanical/enclosure-fit.md for geometry, references, and credits.

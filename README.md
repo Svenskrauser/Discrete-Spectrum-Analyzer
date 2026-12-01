@@ -1,20 +1,20 @@
 # Discrete Spectrum Analyzer
 
 <p align="center">
-  <img src="assets/discrete-spectrum-analyzer-cover.webp" width="100%" alt="Discrete Spectrum Analyzer revision 1.4. KiCad render of the ESP32 and four Ebyte radio modules on the green carrier board.">
+  <img src="assets/discrete-spectrum-analyzer-cover.webp" width="100%" alt="Discrete Spectrum Analyzer revision 1.4.1, with updated 3D models for the ESP32 DevKit and four Ebyte radio modules on the green carrier board.">
 </p>
 
 <p align="center">
   <a href="#hardware">Hardware</a> ·
   <a href="#open-the-project">Open the project</a> ·
   <a href="#fabrication">Fabrication</a> ·
-  <a href="#board-step">Board STEP</a> ·
+  <a href="#mechanical-models">STEP models</a> ·
   <a href="LICENSE">AGPLv3</a>
 </p>
 
 The **Discrete Spectrum Analyzer** is an electronics project built around an ESP32-WROOM-32U DevKit and four socketed Ebyte E01-2G4M27D radio modules. The radios support received-power detection by channel, which firmware can use to scan 2.4 GHz activity. Firmware and antennas are separate from the electronics in this repository.
 
-**Rev. 1.4** moves the TP4056 V107 charger to the underside of the carrier. The module solders directly to six pads, with four clearance slots under its USB-C connector. The connector is offset by 2 mm along the board edge relative to Rev. 1.3.
+**Rev. 1.4.1** updates the mechanical models for the ESP32 DevKit, Ebyte radio assemblies, Panasonic capacitors, and side switch. It adds a populated STEP for enclosure design. The PCB and fabrication files are Rev. 1.4, with the TP4056 V107 charger mounted on six pads on the underside.
 
 ## 3D views
 
@@ -50,7 +50,7 @@ The **Discrete Spectrum Analyzer** is an electronics project built around an ESP
 ## Open the project
 
 - Open [the Protoflow project](hardware/ESP32_32U_E01_2G4M27D.protoflow).
-- In KiCad, open [the project file](hardware/ESP32_32U_E01_2G4M27D.kicad_pro), [the schematic](hardware/ESP32_32U_E01_2G4M27D.kicad_sch), or [the PCB](hardware/ESP32_32U_E01_2G4M27D.kicad_pcb). The populated 3D view requires external component models. The renders show those models installed.
+- In KiCad, open [the project file](hardware/ESP32_32U_E01_2G4M27D.kicad_pro), [the schematic](hardware/ESP32_32U_E01_2G4M27D.kicad_sch), or [the PCB](hardware/ESP32_32U_E01_2G4M27D.kicad_pcb). The component models are included and load from paths relative to the KiCad project.
 
 ## Fabrication
 
@@ -60,9 +60,11 @@ The **Discrete Spectrum Analyzer** is an electronics project built around an ESP
 
 KiCad reports zero ERC findings, zero DRC errors and zero unconnected items. The remaining warnings cover ten footprint library mismatches, one silkscreen overlap, and thirteen PCB-to-schematic field mismatches. The Rev. 1.4 Gerber and drill geometry matches the package supplied with this revision.
 
-## Board STEP
+## Mechanical models
 
-[Download the Rev. 1.4 bare PCB STEP](mechanical/discrete-spectrum-analyzer-r1.4-board.step) for enclosure design. It includes the board outline, drill geometry, and the four USB-C clearance slots.
+- [Download the populated Rev. 1.4.1 assembly STEP](https://raw.githubusercontent.com/Svenskrauser/Discrete-Spectrum-Analyzer/v1.4.1/mechanical/discrete-spectrum-analyzer-r1.4.1-assembly.step) for enclosure design. The modeled assembly measures **83.53 × 95.80 × 21.79 mm** in X, Y, and Z.
+- [Bare Rev. 1.4 PCB STEP](mechanical/discrete-spectrum-analyzer-r1.4-board.step), with the carrier outline, drill geometry, and USB-C clearance slots.
+- [Connector locations, enclosure clearances, and model sources](mechanical/enclosure-fit.md).
 
 ## License
 
